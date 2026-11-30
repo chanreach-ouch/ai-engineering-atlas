@@ -1,0 +1,22 @@
+# AI Engineering Glossary
+
+- **Activation Function**: Non-linear function applied element-wise to neuron pre-activations (e.g., ReLU, GELU, Sigmoid) enabling neural networks to represent non-linear mappings.
+- **Autograd (Automatic Differentiation)**: Exact computation of derivatives by recording operations on a computational graph and applying the chain rule in reverse mode.
+- **Attention (Scaled Dot-Product)**: Mechanism computing context-weighted combinations of values $\text{softmax}(QK^\top / \sqrt{d_k})V$.
+- **Backpropagation**: Reverse-mode automatic differentiation applied to compute loss gradients with respect to all network parameters.
+- **Bias–Variance Trade-off**: Decomposition of expected squared error into irreducible noise, squared bias (underfitting error), and variance (sensitivity to training sample fluctuations).
+- **Calibration**: Degree to which predicted probabilities reflect true empirical outcome frequencies (evaluated via Brier score and reliability diagrams).
+- **CER / WER**: Character Error Rate and Word Error Rate; Levenshtein edit-distance ratios used to evaluate OCR and speech recognition systems.
+- **Data Leakage**: Inadvertent use of test-set or future information during preprocessing, feature selection, or training, producing unrealistically optimistic validation scores.
+- **Eigendecomposition**: Factorization of a square matrix $A = Q \Lambda Q^{-1}$ into eigenvectors and eigenvalues.
+- **Gradient Descent**: First-order iterative optimization updating parameters opposite the gradient of the loss: $\theta \leftarrow \theta - \eta \nabla_\theta L$.
+- **LoRA (Low-Rank Adaptation)**: Parameter-efficient fine-tuning method adding trainable low-rank matrices $BA$ to frozen pretrained weight matrices.
+- **MDP (Markov Decision Process)**: Mathematical framework $(S, A, P, R, \gamma)$ for sequential decision-making under uncertainty.
+- **MLE / MAP**: Maximum Likelihood Estimation (maximizing $P(D|\theta)$) and Maximum A Posteriori Estimation (maximizing $P(\theta|D) \propto P(D|\theta)P(\theta)$).
+- **Overfitting**: Condition where a model memorizes noise in the training set, yielding low training error but high generalization error.
+- **Perplexity**: Exponential of average cross-entropy loss per token, $\exp(\mathcal{L}_{\text{CE}})$, measuring language model uncertainty.
+- **Precision / Recall**: Precision $= TP/(TP+FP)$ (purity of positive predictions); Recall $= TP/(TP+FN)$ (coverage of actual positives).
+- **RAG (Retrieval-Augmented Generation)**: Grounding LLM responses with retrieved external documents to improve accuracy, citations, and freshness.
+- **SVD (Singular Value Decomposition)**: Universal matrix factorization $A = U \Sigma V^\top$ defined for any real or complex $m \times n$ matrix.
+- **Stationarity**: Time-series property where statistical moments (mean, variance, autocovariance) do not vary over time.
+- **Walk-Forward Validation**: Expanding or sliding-window backtesting for time series that respects chronological ordering.

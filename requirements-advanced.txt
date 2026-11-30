@@ -1,0 +1,41 @@
+# Optional & Advanced requirements for Modules 04 (extra boosters), 09-14 (LLMs, RAG, RL, Data Eng, MLOps)
+# Install after requirements.txt inside a dedicated virtual environment.
+# For NVIDIA RTX 4060 / CUDA GPU support on Windows/Linux, install PyTorch with CUDA from https://pytorch.org/get-started/locally/
+# Example: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+
+# Interactive visualization
+plotly>=5.22.0
+ipywidgets>=8.1.0
+
+# Additional Gradient Boosting & Forecasting
+lightgbm>=4.3.0
+catboost>=1.2.5
+prophet>=1.1.5
+arch>=7.0.0
+
+# Explainability & Imbalanced Learning
+imbalanced-learn>=0.12.0
+lime>=0.2.0.1
+
+# Computer Vision & OCR
+torchvision>=0.18.0
+Pillow>=10.3.0
+
+# Transformers, LLMs & RAG
+transformers>=4.41.0
+datasets>=2.19.0
+tokenizers>=0.19.0
+peft>=0.11.0
+accelerate>=0.30.0
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+
+# Reinforcement Learning
+gymnasium>=0.29.1
+
+# Data Engineering & MLOps
+pyspark>=3.5.1
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.30
+mlflow>=2.14.0
+httpx>=0.27.0

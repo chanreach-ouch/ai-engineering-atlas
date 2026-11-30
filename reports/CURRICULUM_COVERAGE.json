@@ -1,0 +1,91 @@
+{
+  "total_notebooks": 204,
+  "implemented_notebooks": 0,
+  "implementation_pct": 0.0,
+  "validated_notebooks": 0,
+  "execution_validation_pct": 0.0,
+  "required_total": 186,
+  "required_implemented": 0,
+  "modules": {
+    "00_Python_and_Environment": {
+      "total": 10,
+      "implemented": 0,
+      "validated": 0
+    },
+    "01_Mathematics_for_AI": {
+      "total": 15,
+      "implemented": 0,
+      "validated": 0
+    },
+    "02_Probability_and_Statistics": {
+      "total": 13,
+      "implemented": 0,
+      "validated": 0
+    },
+    "03_Data_Science_and_Preprocessing": {
+      "total": 12,
+      "implemented": 0,
+      "validated": 0
+    },
+    "04_Supervised_Machine_Learning": {
+      "total": 18,
+      "implemented": 0,
+      "validated": 0
+    },
+    "05_Unsupervised_Machine_Learning": {
+      "total": 11,
+      "implemented": 0,
+      "validated": 0
+    },
+    "06_Applied_Machine_Learning": {
+      "total": 11,
+      "implemented": 0,
+      "validated": 0
+    },
+    "07_Time_Series_and_Financial_Forecasting": {
+      "total": 13,
+      "implemented": 0,
+      "validated": 0
+    },
+    "08_Deep_Learning_and_PyTorch": {
+      "total": 13,
+      "implemented": 0,
+      "validated": 0
+    },
+    "09_Computer_Vision": {
+      "total": 13,
+      "implemented": 0,
+      "validated": 0
+    },
+    "10_Natural_Language_Processing": {
+      "total": 11,
+      "implemented": 0,
+      "validated": 0
+    },
+    "11_Transformers_and_LLMs": {
+      "total": 15,
+      "implemented": 0,
+      "validated": 0
+    },
+    "12_Generative_AI_RAG_and_Agents": {
+      "total": 13,
+      "implemented": 0,
+      "validated": 0
+    },
+    "13_Reinforcement_Learning": {
+      "total": 10,
+      "implemented": 0,
+      "validated": 0
+    },
+    "14_Data_Engineering_and_MLOps": {
+      "total": 14,
+      "implemented": 0,
+      "validated": 0
+    },
+    "15_Capstone_Projects": {
+      "total": 12,
+      "implemented": 0,
+      "validated": 0
+    }
+  }
+}

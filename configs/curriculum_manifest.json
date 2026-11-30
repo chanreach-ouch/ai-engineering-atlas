@@ -1,0 +1,4217 @@
+{
+  "course_name": "AI Engineering: Zero to Advanced",
+  "version": "1.0.0",
+  "total_notebooks": 204,
+  "total_hours": 629.0,
+  "notebooks": [
+    {
+      "notebook_id": "M00-01",
+      "module": "00_Python_and_Environment",
+      "title": "Python Fundamentals and Control Flow",
+      "file_path": "00_Python_and_Environment/01_Python_Fundamentals_and_Control_Flow.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-02",
+      "module": "00_Python_and_Environment",
+      "title": "Functions, Scope, and Functional Patterns",
+      "file_path": "00_Python_and_Environment/02_Functions_Scope_and_Functional_Patterns.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-01"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-03",
+      "module": "00_Python_and_Environment",
+      "title": "Object-Oriented Programming for ML",
+      "file_path": "00_Python_and_Environment/03_Object_Oriented_Programming_for_ML.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-02"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-04",
+      "module": "00_Python_and_Environment",
+      "title": "Iterators, Generators, Exceptions, and File Handling",
+      "file_path": "00_Python_and_Environment/04_Iterators_Generators_Exceptions_and_Files.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-02"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-05",
+      "module": "00_Python_and_Environment",
+      "title": "Type Hints, Testing, and Debugging",
+      "file_path": "00_Python_and_Environment/05_Type_Hints_Testing_and_Debugging.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-03",
+        "M00-04"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-06",
+      "module": "00_Python_and_Environment",
+      "title": "NumPy Arrays, Broadcasting, and Vectorization",
+      "file_path": "00_Python_and_Environment/06_NumPy_Arrays_Broadcasting_and_Vectorization.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-01"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-07",
+      "module": "00_Python_and_Environment",
+      "title": "Pandas DataFrames and Tabular Analysis",
+      "file_path": "00_Python_and_Environment/07_Pandas_DataFrames_and_Analysis.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-06"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-08",
+      "module": "00_Python_and_Environment",
+      "title": "Data Visualization with Matplotlib and Seaborn",
+      "file_path": "00_Python_and_Environment/08_Data_Visualization_Matplotlib_and_Seaborn.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-07"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-09",
+      "module": "00_Python_and_Environment",
+      "title": "Development Environment, Git, VS Code, and Performance",
+      "file_path": "00_Python_and_Environment/09_Dev_Environment_Git_Venv_VSCode_and_Performance.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-05"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M00-10",
+      "module": "00_Python_and_Environment",
+      "title": "Mini-Project: Exploratory Data Analysis on Business Dataset",
+      "file_path": "00_Python_and_Environment/10_Mini_Project_Business_EDA.ipynb",
+      "kind": "mini_project",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-07",
+        "M00-08"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-01",
+      "module": "01_Mathematics_for_AI",
+      "title": "Scalars, Vectors, Matrices, and Tensors",
+      "file_path": "01_Mathematics_for_AI/01_Scalars_Vectors_Matrices_and_Tensors.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-06"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-02",
+      "module": "01_Mathematics_for_AI",
+      "title": "Vector Operations, Dot Products, and Norms",
+      "file_path": "01_Mathematics_for_AI/02_Vector_Operations_Dot_Products_and_Norms.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M01-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-03",
+      "module": "01_Mathematics_for_AI",
+      "title": "Matrix Multiplication and Linear Transformations",
+      "file_path": "01_Mathematics_for_AI/03_Matrix_Multiplication_and_Linear_Transformations.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M01-02"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-04",
+      "module": "01_Mathematics_for_AI",
+      "title": "Linear Independence, Rank, and Orthogonality",
+      "file_path": "01_Mathematics_for_AI/04_Linear_Independence_Rank_and_Orthogonality.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-05",
+      "module": "01_Mathematics_for_AI",
+      "title": "Determinants, Matrix Inverses, and Linear Systems",
+      "file_path": "01_Mathematics_for_AI/05_Determinants_Inverses_and_Linear_Systems.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-06",
+      "module": "01_Mathematics_for_AI",
+      "title": "Eigenvalues, Eigenvectors, and Eigendecomposition",
+      "file_path": "01_Mathematics_for_AI/06_Eigenvalues_Eigenvectors_and_Eigendecomposition.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-07",
+      "module": "01_Mathematics_for_AI",
+      "title": "Singular Value Decomposition and Positive Definite Matrices",
+      "file_path": "01_Mathematics_for_AI/07_Singular_Value_Decomposition_and_PSD_Matrices.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-06"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-08",
+      "module": "01_Mathematics_for_AI",
+      "title": "Limits, Derivatives, and Partial Derivatives",
+      "file_path": "01_Mathematics_for_AI/08_Limits_Derivatives_and_Partial_Derivatives.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-09",
+      "module": "01_Mathematics_for_AI",
+      "title": "Chain Rule, Gradients, and Jacobian Matrices",
+      "file_path": "01_Mathematics_for_AI/09_Chain_Rule_Gradients_and_Jacobians.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-03",
+        "M01-08"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-10",
+      "module": "01_Mathematics_for_AI",
+      "title": "Hessian Matrices and Taylor Approximation",
+      "file_path": "01_Mathematics_for_AI/10_Hessian_Matrices_and_Taylor_Approximation.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-09"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-11",
+      "module": "01_Mathematics_for_AI",
+      "title": "Convex and Non-Convex Optimization",
+      "file_path": "01_Mathematics_for_AI/11_Convex_and_NonConvex_Optimization.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-07",
+        "M01-10"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-12",
+      "module": "01_Mathematics_for_AI",
+      "title": "Gradient Descent, SGD, and Mini-Batch Gradient Descent",
+      "file_path": "01_Mathematics_for_AI/12_Gradient_Descent_SGD_and_MiniBatch.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-09",
+        "M01-11"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-13",
+      "module": "01_Mathematics_for_AI",
+      "title": "Momentum, RMSProp, and Adam Optimizers",
+      "file_path": "01_Mathematics_for_AI/13_Momentum_RMSProp_and_Adam.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-12"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-14",
+      "module": "01_Mathematics_for_AI",
+      "title": "Learning Rate Schedules and Numerical Stability",
+      "file_path": "01_Mathematics_for_AI/14_Learning_Rate_Schedules_and_Numerical_Stability.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-13"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M01-15",
+      "module": "01_Mathematics_for_AI",
+      "title": "Mini-Project: Mathematical Optimization Library from Scratch",
+      "file_path": "01_Mathematics_for_AI/15_Mini_Project_Optimization_Library_From_Scratch.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-12",
+        "M01-13"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-01",
+      "module": "02_Probability_and_Statistics",
+      "title": "Descriptive Statistics, Population, and Samples",
+      "file_path": "02_Probability_and_Statistics/01_Descriptive_Statistics_Population_and_Samples.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-06",
+        "M00-07"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-02",
+      "module": "02_Probability_and_Statistics",
+      "title": "Probability Theory and Conditional Probability",
+      "file_path": "02_Probability_and_Statistics/02_Probability_Theory_and_Conditional_Probability.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M02-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-03",
+      "module": "02_Probability_and_Statistics",
+      "title": "Bayes Theorem and Bayesian Inference",
+      "file_path": "02_Probability_and_Statistics/03_Bayes_Theorem_and_Bayesian_Updating.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-04",
+      "module": "02_Probability_and_Statistics",
+      "title": "Random Variables, Expectation, Variance, and Covariance",
+      "file_path": "02_Probability_and_Statistics/04_Random_Variables_Expectation_Variance_Covariance.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M02-02"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-05",
+      "module": "02_Probability_and_Statistics",
+      "title": "Discrete Distributions: Bernoulli, Binomial, and Poisson",
+      "file_path": "02_Probability_and_Statistics/05_Discrete_Distributions_Bernoulli_Binomial_Poisson.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M02-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-06",
+      "module": "02_Probability_and_Statistics",
+      "title": "Continuous Distributions: Uniform, Normal, and Exponential",
+      "file_path": "02_Probability_and_Statistics/06_Continuous_Distributions_Uniform_Normal_Exponential.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M02-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-07",
+      "module": "02_Probability_and_Statistics",
+      "title": "Law of Large Numbers and Central Limit Theorem",
+      "file_path": "02_Probability_and_Statistics/07_Law_of_Large_Numbers_and_Central_Limit_Theorem.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-05",
+        "M02-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-08",
+      "module": "02_Probability_and_Statistics",
+      "title": "Sampling Methods and Confidence Intervals",
+      "file_path": "02_Probability_and_Statistics/08_Sampling_Methods_and_Confidence_Intervals.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-07"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-09",
+      "module": "02_Probability_and_Statistics",
+      "title": "Hypothesis Testing, P-Values, and T-Tests",
+      "file_path": "02_Probability_and_Statistics/09_Hypothesis_Testing_PValues_and_TTests.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-08"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-10",
+      "module": "02_Probability_and_Statistics",
+      "title": "Chi-Square Tests and ANOVA",
+      "file_path": "02_Probability_and_Statistics/10_ChiSquare_Tests_and_ANOVA.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-09"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-11",
+      "module": "02_Probability_and_Statistics",
+      "title": "Maximum Likelihood and Maximum A Posteriori Estimation",
+      "file_path": "02_Probability_and_Statistics/11_Maximum_Likelihood_and_MAP_Estimation.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-03",
+        "M01-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-12",
+      "module": "02_Probability_and_Statistics",
+      "title": "A/B Testing, Bootstrap Methods, and Monte Carlo Simulation",
+      "file_path": "02_Probability_and_Statistics/12_AB_Testing_Bootstrap_and_Monte_Carlo.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M02-13",
+      "module": "02_Probability_and_Statistics",
+      "title": "Mini-Project: Statistical Analysis and A/B Testing for Finance & E-Commerce",
+      "file_path": "02_Probability_and_Statistics/13_Mini_Project_Financial_AB_Testing_and_Risk_Stats.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-09",
+        "M02-12"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-01",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Data Science Lifecycle and Structured vs Unstructured Data",
+      "file_path": "03_Data_Science_and_Preprocessing/01_Data_Science_Lifecycle_and_Data_Types.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-07"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-02",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "SQL Fundamentals and Joins for Data Science",
+      "file_path": "03_Data_Science_and_Preprocessing/02_SQL_Fundamentals_and_Joins_for_Data_Science.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M03-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-03",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "SQL Common Table Expressions and Window Functions",
+      "file_path": "03_Data_Science_and_Preprocessing/03_SQL_CTEs_and_Window_Functions.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-04",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Systematic Exploratory Data Analysis Workflow",
+      "file_path": "03_Data_Science_and_Preprocessing/04_Exploratory_Data_Analysis_Systematic_Workflow.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-08",
+        "M02-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-05",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Missing Values, Duplicates, and Outlier Detection",
+      "file_path": "03_Data_Science_and_Preprocessing/05_Missing_Values_Duplicates_and_Outlier_Detection.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-06",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Feature Scaling, Normalization, and Standardization",
+      "file_path": "03_Data_Science_and_Preprocessing/06_Feature_Scaling_Normalization_and_Standardization.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M03-05"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-07",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Categorical Encoding and Data Transformations",
+      "file_path": "03_Data_Science_and_Preprocessing/07_Categorical_Encoding_and_Data_Transformations.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-08",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Feature Engineering and Feature Selection",
+      "file_path": "03_Data_Science_and_Preprocessing/08_Feature_Engineering_and_Feature_Selection.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-09",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Data Quality Validation and Data Leakage Prevention",
+      "file_path": "03_Data_Science_and_Preprocessing/09_Data_Quality_Validation_and_Leakage_Prevention.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-10",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Handling Imbalanced Datasets",
+      "file_path": "03_Data_Science_and_Preprocessing/10_Handling_Imbalanced_Datasets.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-09"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-11",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Business Storytelling and Visual Communication",
+      "file_path": "03_Data_Science_and_Preprocessing/11_Business_Storytelling_and_Visual_Communication.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M03-04"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M03-12",
+      "module": "03_Data_Science_and_Preprocessing",
+      "title": "Mini-Project: End-to-End Banking Customer Data Analysis",
+      "file_path": "03_Data_Science_and_Preprocessing/12_Mini_Project_Banking_Customer_Data_Analysis.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-05",
+        "M03-08",
+        "M03-09"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-01",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Simple Linear Regression",
+      "file_path": "04_Supervised_Machine_Learning/01_Simple_Linear_Regression.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M01-12",
+        "M03-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-02",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Multiple Linear Regression and Normal Equation",
+      "file_path": "04_Supervised_Machine_Learning/02_Multiple_Linear_Regression_and_Normal_Equation.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-01",
+        "M01-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-03",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Polynomial Regression",
+      "file_path": "04_Supervised_Machine_Learning/03_Polynomial_Regression.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-02"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-04",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Ridge, Lasso, and Elastic Net Regression",
+      "file_path": "04_Supervised_Machine_Learning/04_Ridge_Lasso_and_ElasticNet_Regression.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-03"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-05",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Logistic Regression",
+      "file_path": "04_Supervised_Machine_Learning/05_Logistic_Regression.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-02",
+        "M02-11"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-06",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Softmax Regression for Multiclass Classification",
+      "file_path": "04_Supervised_Machine_Learning/06_Softmax_Regression_Multiclass.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-07",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "K-Nearest Neighbors",
+      "file_path": "04_Supervised_Machine_Learning/07_K_Nearest_Neighbors.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M01-02",
+        "M03-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-08",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Naive Bayes Classifiers",
+      "file_path": "04_Supervised_Machine_Learning/08_Naive_Bayes_Classifiers.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-09",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Decision Trees for Classification (Gini & Entropy)",
+      "file_path": "04_Supervised_Machine_Learning/09_Decision_Trees_Classification_Gini_Entropy.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-10",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Decision Trees for Regression",
+      "file_path": "04_Supervised_Machine_Learning/10_Decision_Trees_Regression.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-09"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-11",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Random Forest and Extra Trees",
+      "file_path": "04_Supervised_Machine_Learning/11_Random_Forest_and_Extra_Trees.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-09",
+        "M04-10"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-12",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Support Vector Machines and Maximum-Margin Classification",
+      "file_path": "04_Supervised_Machine_Learning/12_Support_Vector_Machines_Maximum_Margin.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-11",
+        "M04-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-13",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Kernel SVM and Support Vector Regression",
+      "file_path": "04_Supervised_Machine_Learning/13_Kernel_SVM_and_Support_Vector_Regression.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M04-12"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-14",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Bagging and AdaBoost",
+      "file_path": "04_Supervised_Machine_Learning/14_Bagging_and_AdaBoost.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-09"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-15",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Gradient Boosting Machines",
+      "file_path": "04_Supervised_Machine_Learning/15_Gradient_Boosting_Machines.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-14",
+        "M04-10"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-16",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "XGBoost, LightGBM, and CatBoost",
+      "file_path": "04_Supervised_Machine_Learning/16_XGBoost_LightGBM_and_CatBoost.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-15"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-17",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Voting and Stacking Ensembles",
+      "file_path": "04_Supervised_Machine_Learning/17_Voting_and_Stacking_Ensembles.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-11",
+        "M04-16"
+      ],
+      "estimated_hours": 2.5,
+      "required": false,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M04-18",
+      "module": "04_Supervised_Machine_Learning",
+      "title": "Mini-Project: Credit Scoring and Loan Default Prediction",
+      "file_path": "04_Supervised_Machine_Learning/18_Mini_Project_Credit_Scoring_and_Loan_Default.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-05",
+        "M04-16"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-01",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Unsupervised Learning Fundamentals and Distance Metrics",
+      "file_path": "05_Unsupervised_Machine_Learning/01_Unsupervised_Learning_and_Distance_Metrics.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M01-02",
+        "M03-06"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-02",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "K-Means Clustering and K-Means++",
+      "file_path": "05_Unsupervised_Machine_Learning/02_KMeans_and_KMeans_PlusPlus.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M05-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-03",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Hierarchical Clustering",
+      "file_path": "05_Unsupervised_Machine_Learning/03_Hierarchical_Clustering.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M05-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-04",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "DBSCAN and HDBSCAN",
+      "file_path": "05_Unsupervised_Machine_Learning/04_DBSCAN_and_HDBSCAN.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M05-02"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-05",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Gaussian Mixture Models and Expectation-Maximization",
+      "file_path": "05_Unsupervised_Machine_Learning/05_Gaussian_Mixture_Models_and_EM.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M02-11",
+        "M05-02"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-06",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Principal Component Analysis (PCA)",
+      "file_path": "05_Unsupervised_Machine_Learning/06_Principal_Component_Analysis.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-06",
+        "M01-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-07",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Independent Component Analysis (ICA)",
+      "file_path": "05_Unsupervised_Machine_Learning/07_Independent_Component_Analysis.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M05-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": false,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-08",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "t-SNE and UMAP Manifold Visualization",
+      "file_path": "05_Unsupervised_Machine_Learning/08_tSNE_and_UMAP_Manifold_Visualization.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M05-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-09",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Anomaly Detection: Isolation Forest, LOF, and One-Class SVM",
+      "file_path": "05_Unsupervised_Machine_Learning/09_Anomaly_Detection_IsolationForest_LOF_OneClassSVM.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M05-01"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-10",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Association Rule Mining and Apriori Algorithm",
+      "file_path": "05_Unsupervised_Machine_Learning/10_Association_Rules_and_Apriori.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-02"
+      ],
+      "estimated_hours": 2.0,
+      "required": false,
+      "career_tracks": [
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M05-11",
+      "module": "05_Unsupervised_Machine_Learning",
+      "title": "Mini-Project: Customer Segmentation and Transaction Anomaly Detection",
+      "file_path": "05_Unsupervised_Machine_Learning/11_Mini_Project_Customer_Segmentation_and_Anomaly_Detection.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M05-02",
+        "M05-06",
+        "M05-09"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-01",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Problem Formulation and Baseline Models",
+      "file_path": "06_Applied_Machine_Learning/01_Problem_Formulation_and_Baseline_Models.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-05"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-02",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Bias-Variance Trade-off and Learning Curves",
+      "file_path": "06_Applied_Machine_Learning/02_Bias_Variance_Tradeoff_and_Learning_Curves.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-03",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Train-Validation-Test Splitting, Stratified and Group CV",
+      "file_path": "06_Applied_Machine_Learning/03_Splitting_Strategies_and_Cross_Validation.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-09",
+        "M06-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-04",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Hyperparameter Optimization: Grid, Random, Bayesian, Optuna",
+      "file_path": "06_Applied_Machine_Learning/04_Hyperparameter_Tuning_Grid_Random_Bayesian_Optuna.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M06-03"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-05",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Scikit-learn Pipelines and ColumnTransformers",
+      "file_path": "06_Applied_Machine_Learning/05_Scikit_Learn_Pipelines_and_ColumnTransformers.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-07",
+        "M06-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-06",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Class Imbalance, SMOTE, and Their Limitations",
+      "file_path": "06_Applied_Machine_Learning/06_Class_Imbalance_SMOTE_and_Limitations.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-10",
+        "M06-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-07",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Threshold Optimization and Probability Calibration",
+      "file_path": "06_Applied_Machine_Learning/07_Threshold_Optimization_and_Probability_Calibration.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-05",
+        "M06-06"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-08",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Model Explainability: Permutation Importance, SHAP, and LIME",
+      "file_path": "06_Applied_Machine_Learning/08_Explainability_Feature_Permutation_SHAP_LIME.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M04-16",
+        "M06-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-09",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Error Analysis and Principled Model Selection",
+      "file_path": "06_Applied_Machine_Learning/09_Error_Analysis_and_Model_Selection.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M06-02",
+        "M06-08"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-10",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Model Fairness, Robustness, and Reproducibility",
+      "file_path": "06_Applied_Machine_Learning/10_Fairness_Robustness_and_Reproducibility.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M06-07",
+        "M06-08"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M06-11",
+      "module": "06_Applied_Machine_Learning",
+      "title": "Mini-Project: Production-Quality Fraud Detection with Explainability",
+      "file_path": "06_Applied_Machine_Learning/11_Mini_Project_Production_Fraud_Detection_Explainable.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M06-05",
+        "M06-07",
+        "M06-08"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-01",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Time-Series Fundamentals: Trends, Seasonality, Cycles, and Noise",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/01_Time_Series_Fundamentals_Trends_Seasonality_Noise.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-07",
+        "M02-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-02",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Stationarity, ADF/KPSS Tests, and Decomposition",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/02_Stationarity_ADF_KPSS_and_Decomposition.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-01",
+        "M02-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-03",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "ACF, PACF, and Naive / Seasonal-Naive Baselines",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/03_ACF_PACF_and_Naive_Baselines.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-02"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-04",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Moving Averages, Exponential Smoothing, and Holt-Winters",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/04_Moving_Averages_Exponential_Smoothing_HoltWinters.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-03"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-05",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "AR, MA, and ARMA Models",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/05_AR_MA_and_ARMA_Models.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-03"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-06",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "ARIMA, SARIMA, and SARIMAX",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/06_ARIMA_SARIMA_and_SARIMAX.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-05"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-07",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "VAR, VARX, Cointegration, and VECM",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/07_VAR_VARX_Cointegration_and_VECM.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M07-06"
+      ],
+      "estimated_hours": 3.5,
+      "required": false,
+      "career_tracks": [
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-08",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Financial Volatility Modeling: ARCH and GARCH",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/08_Financial_Volatility_ARCH_and_GARCH.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M07-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-09",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Prophet and Additive Forecasting Models",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/09_Prophet_and_Additive_Forecasting_Models.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": false,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-10",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "ML Forecasting: Lag/Rolling Features with XGBoost & LightGBM",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/10_ML_Forecasting_Lags_Rolling_XGBoost_LightGBM.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-03",
+        "M04-16"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-11",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Deep Learning Forecasting: LSTM, Multivariate, and Multi-Step",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/11_Deep_Learning_Forecasting_LSTM_Multivariate_MultiStep.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M07-10",
+        "M08-09"
+      ],
+      "estimated_hours": 3.5,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-12",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Walk-Forward Validation, Prediction Intervals, and Market Limitations",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/12_Walk_Forward_Validation_Intervals_and_Risk_Limitations.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-06",
+        "M07-10"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M07-13",
+      "module": "07_Time_Series_and_Financial_Forecasting",
+      "title": "Mini-Project: Financial Forecasting and Risk Analytics System",
+      "file_path": "07_Time_Series_and_Financial_Forecasting/13_Mini_Project_Financial_Forecasting_and_Risk_Analytics.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M07-06",
+        "M07-10",
+        "M07-12"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "Financial Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-01",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Perceptron and Artificial Neural Networks",
+      "file_path": "08_Deep_Learning_and_PyTorch/01_Perceptron_and_Artificial_Neural_Networks.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M01-03",
+        "M04-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-02",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Multilayer Perceptron, Forward Propagation, and Computational Graphs",
+      "file_path": "08_Deep_Learning_and_PyTorch/02_MLP_Forward_Propagation_and_Computational_Graphs.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-01"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-03",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Backpropagation and Automatic Differentiation from Scratch",
+      "file_path": "08_Deep_Learning_and_PyTorch/03_Backpropagation_and_Autodiff_From_Scratch.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-02",
+        "M01-09"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-04",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Activation Functions and Loss Functions",
+      "file_path": "08_Deep_Learning_and_PyTorch/04_Activation_Functions_and_Loss_Functions.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-05",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Weight Initialization (Xavier/He) and Gradient Pathologies",
+      "file_path": "08_Deep_Learning_and_PyTorch/05_Weight_Initialization_and_Vanishing_Exploding_Gradients.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-06",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Regularization: Dropout, BatchNorm, and LayerNorm",
+      "file_path": "08_Deep_Learning_and_PyTorch/06_Regularization_Dropout_BatchNorm_LayerNorm.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-07",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Deep Learning Optimizers and Learning Rate Schedulers",
+      "file_path": "08_Deep_Learning_and_PyTorch/07_Deep_Learning_Optimizers_and_LR_Schedulers.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M01-13",
+        "M08-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-08",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "PyTorch Tensors and Autograd",
+      "file_path": "08_Deep_Learning_and_PyTorch/08_PyTorch_Tensors_and_Autograd.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-09",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "PyTorch Dataset, DataLoader, and Custom nn.Module",
+      "file_path": "08_Deep_Learning_and_PyTorch/09_PyTorch_Dataset_DataLoader_and_nn_Module.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-08"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-10",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Training/Validation Loops, Checkpointing, and Early Stopping",
+      "file_path": "08_Deep_Learning_and_PyTorch/10_Training_Validation_Loops_Checkpointing_EarlyStopping.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-11",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Mixed Precision, GPU Training, and Memory Efficiency",
+      "file_path": "08_Deep_Learning_and_PyTorch/11_Mixed_Precision_GPU_Training_and_Efficiency.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M08-10"
+      ],
+      "estimated_hours": 2.5,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-12",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Transfer Learning Fundamentals",
+      "file_path": "08_Deep_Learning_and_PyTorch/12_Transfer_Learning_Fundamentals.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-10"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Computer Vision Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M08-13",
+      "module": "08_Deep_Learning_and_PyTorch",
+      "title": "Mini-Project: NumPy Neural Network Framework and PyTorch Classifier",
+      "file_path": "08_Deep_Learning_and_PyTorch/13_Mini_Project_NumPy_NN_Framework_and_PyTorch_Classifier.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-03",
+        "M08-10"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-01",
+      "module": "09_Computer_Vision",
+      "title": "Digital Image Representation, Color Spaces, and OpenCV",
+      "file_path": "09_Computer_Vision/01_Digital_Images_Color_Spaces_and_OpenCV.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-02",
+      "module": "09_Computer_Vision",
+      "title": "Image Filtering, Edge Detection, and Preprocessing",
+      "file_path": "09_Computer_Vision/02_Image_Filtering_Edge_Detection_and_Preprocessing.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M09-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-03",
+      "module": "09_Computer_Vision",
+      "title": "Convolution Operation, Padding, Stride, and Pooling",
+      "file_path": "09_Computer_Vision/03_Convolution_Padding_Stride_and_Pooling.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M09-02",
+        "M08-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-04",
+      "module": "09_Computer_Vision",
+      "title": "CNN Forward and Backward Propagation from Scratch",
+      "file_path": "09_Computer_Vision/04_CNN_Forward_and_Backward_Propagation.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-03",
+        "M08-03"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-05",
+      "module": "09_Computer_Vision",
+      "title": "Classic CNN Architectures: LeNet, AlexNet, and VGG",
+      "file_path": "09_Computer_Vision/05_Classic_CNNs_LeNet_AlexNet_VGG.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M09-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-06",
+      "module": "09_Computer_Vision",
+      "title": "Modern CNNs: ResNet, MobileNet, and EfficientNet",
+      "file_path": "09_Computer_Vision/06_Modern_CNNs_ResNet_MobileNet_EfficientNet.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M09-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-07",
+      "module": "09_Computer_Vision",
+      "title": "Data Augmentation and Vision Transfer Learning",
+      "file_path": "09_Computer_Vision/07_Data_Augmentation_and_Vision_Transfer_Learning.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M09-06",
+        "M08-12"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-08",
+      "module": "09_Computer_Vision",
+      "title": "Object Detection: Bounding Boxes, IoU, NMS, R-CNN, and YOLO",
+      "file_path": "09_Computer_Vision/08_Object_Detection_BBox_IoU_NMS_RCNN_YOLO.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-06"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-09",
+      "module": "09_Computer_Vision",
+      "title": "Semantic and Instance Segmentation with U-Net",
+      "file_path": "09_Computer_Vision/09_Semantic_and_Instance_Segmentation_UNet.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-06"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-10",
+      "module": "09_Computer_Vision",
+      "title": "Vision Transformers (ViT)",
+      "file_path": "09_Computer_Vision/10_Vision_Transformers_ViT.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-06",
+        "M11-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-11",
+      "module": "09_Computer_Vision",
+      "title": "OCR Fundamentals, CTC Loss, and CRNN",
+      "file_path": "09_Computer_Vision/11_OCR_Fundamentals_CTC_Loss_and_CRNN.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-06",
+        "M10-08"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-12",
+      "module": "09_Computer_Vision",
+      "title": "Document Preprocessing, Layout, Deskewing, and Khmer OCR (CER/WER)",
+      "file_path": "09_Computer_Vision/12_Document_Preprocessing_Layout_and_Khmer_OCR_CER_WER.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-02",
+        "M09-11"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M09-13",
+      "module": "09_Computer_Vision",
+      "title": "Mini-Project: Khmer Document Intelligence and OCR Pipeline",
+      "file_path": "09_Computer_Vision/13_Mini_Project_Khmer_Document_Intelligence_OCR.ipynb",
+      "kind": "mini_project",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-12"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-01",
+      "module": "10_Natural_Language_Processing",
+      "title": "Text Preprocessing, Unicode, and Khmer Language Challenges",
+      "file_path": "10_Natural_Language_Processing/01_Text_Preprocessing_Unicode_and_Khmer_Challenges.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M00-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-02",
+      "module": "10_Natural_Language_Processing",
+      "title": "Tokenization, Stemming, and Lemmatization",
+      "file_path": "10_Natural_Language_Processing/02_Tokenization_Stemming_and_Lemmatization.ipynb",
+      "kind": "lesson",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "M10-01"
+      ],
+      "estimated_hours": 2.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-03",
+      "module": "10_Natural_Language_Processing",
+      "title": "Bag of Words, TF-IDF, and N-Grams",
+      "file_path": "10_Natural_Language_Processing/03_Bag_of_Words_TFIDF_and_NGrams.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-02",
+        "M03-07"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-04",
+      "module": "10_Natural_Language_Processing",
+      "title": "Text Classification and Sentiment Analysis",
+      "file_path": "10_Natural_Language_Processing/04_Text_Classification_and_Sentiment_Analysis.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-03",
+        "M04-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Scientist",
+        "AI/ML Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-05",
+      "module": "10_Natural_Language_Processing",
+      "title": "Word Embeddings: Word2Vec, CBOW, and Skip-Gram",
+      "file_path": "10_Natural_Language_Processing/05_Word_Embeddings_Word2Vec_CBOW_SkipGram.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-03",
+        "M08-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-06",
+      "module": "10_Natural_Language_Processing",
+      "title": "GloVe, FastText, and Semantic Similarity",
+      "file_path": "10_Natural_Language_Processing/06_GloVe_FastText_and_Semantic_Similarity.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-07",
+      "module": "10_Natural_Language_Processing",
+      "title": "Recurrent Neural Networks and Backpropagation Through Time",
+      "file_path": "10_Natural_Language_Processing/07_RNNs_and_Backpropagation_Through_Time.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-03",
+        "M10-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-08",
+      "module": "10_Natural_Language_Processing",
+      "title": "LSTM, GRU, and Bidirectional Networks",
+      "file_path": "10_Natural_Language_Processing/08_LSTM_GRU_and_Bidirectional_Networks.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-09",
+      "module": "10_Natural_Language_Processing",
+      "title": "Sequence-to-Sequence Models, Encoder-Decoder, and Attention",
+      "file_path": "10_Natural_Language_Processing/09_Seq2Seq_Encoder_Decoder_and_Attention.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M10-08"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-10",
+      "module": "10_Natural_Language_Processing",
+      "title": "Named Entity Recognition, Summarization, and Machine Translation",
+      "file_path": "10_Natural_Language_Processing/10_NER_Summarization_and_Machine_Translation.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M10-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M10-11",
+      "module": "10_Natural_Language_Processing",
+      "title": "Mini-Project: Multilingual Text Classification and Khmer NLP System",
+      "file_path": "10_Natural_Language_Processing/11_Mini_Project_Multilingual_Khmer_NLP_System.ipynb",
+      "kind": "mini_project",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-01",
+        "M10-04",
+        "M10-08"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-01",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Limitations of Recurrent Networks and Transformer Overview",
+      "file_path": "11_Transformers_and_LLMs/01_Limitations_of_RNNs_and_Transformer_Overview.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-09"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-02",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Scaled Dot-Product and Self-Attention from Scratch",
+      "file_path": "11_Transformers_and_LLMs/02_Scaled_Dot_Product_and_Self_Attention_From_Scratch.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-01",
+        "M01-03"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-03",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Multi-Head and Cross-Attention from Scratch",
+      "file_path": "11_Transformers_and_LLMs/03_Multi_Head_and_Cross_Attention_From_Scratch.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-02"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-04",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Positional Encoding and Rotary Positional Embeddings (RoPE)",
+      "file_path": "11_Transformers_and_LLMs/04_Positional_Encoding_and_RoPE.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-05",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Transformer Block, FFN, Residuals, and LayerNorm from Scratch",
+      "file_path": "11_Transformers_and_LLMs/05_Transformer_Block_FFN_Residuals_LayerNorm.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-03",
+        "M11-04",
+        "M08-06"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-06",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Encoder, Decoder, and Encoder-Decoder Models (BERT, GPT, T5)",
+      "file_path": "11_Transformers_and_LLMs/06_Encoder_Decoder_Architectures_BERT_GPT_T5.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M11-05"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-07",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Tokenization Algorithms: BPE and SentencePiece from Scratch",
+      "file_path": "11_Transformers_and_LLMs/07_Tokenization_BPE_and_SentencePiece_From_Scratch.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-08",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Language Modeling, Next-Token Prediction, Cross-Entropy & Perplexity",
+      "file_path": "11_Transformers_and_LLMs/08_Language_Modeling_CrossEntropy_and_Perplexity.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M11-06",
+        "M11-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-09",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Building a Small GPT-Style Language Model from Scratch in PyTorch",
+      "file_path": "11_Transformers_and_LLMs/09_Mini_GPT_From_Scratch_in_PyTorch.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-05",
+        "M11-08"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-10",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Pretraining, Supervised Fine-Tuning, and Instruction Tuning",
+      "file_path": "11_Transformers_and_LLMs/10_Pretraining_SFT_and_Instruction_Tuning.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-11",
+      "module": "11_Transformers_and_LLMs",
+      "title": "PEFT, LoRA, QLoRA, and Quantization",
+      "file_path": "11_Transformers_and_LLMs/11_PEFT_LoRA_QLoRA_and_Quantization.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-10"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-12",
+      "module": "11_Transformers_and_LLMs",
+      "title": "RLHF, Direct Preference Optimization, Distillation, and MoE",
+      "file_path": "11_Transformers_and_LLMs/12_RLHF_DPO_Distillation_and_Mixture_of_Experts.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-10"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-13",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Decoding Strategies: Temperature, Top-k, Top-p, and Beam Search",
+      "file_path": "11_Transformers_and_LLMs/13_Decoding_Temperature_TopK_TopP_BeamSearch.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M11-08"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-14",
+      "module": "11_Transformers_and_LLMs",
+      "title": "KV Caching, Inference Optimization, Context Limits, Eval & Hallucinations",
+      "file_path": "11_Transformers_and_LLMs/14_KV_Cache_Context_Limits_Eval_and_Hallucinations.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-09",
+        "M11-13"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M11-15",
+      "module": "11_Transformers_and_LLMs",
+      "title": "Mini-Project: Build and Train a Miniature GPT-Style Language Model",
+      "file_path": "11_Transformers_and_LLMs/15_Mini_Project_Train_and_Evaluate_Mini_GPT.ipynb",
+      "kind": "mini_project",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-09",
+        "M11-13"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-01",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Autoencoders and Variational Autoencoders (VAE)",
+      "file_path": "12_Generative_AI_RAG_and_Agents/01_Autoencoders_and_Variational_Autoencoders.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M08-09",
+        "M02-11"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Computer Vision Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-02",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Generative Adversarial Networks (GANs)",
+      "file_path": "12_Generative_AI_RAG_and_Agents/02_Generative_Adversarial_Networks.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-01"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-03",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Diffusion Models: Forward, Reverse, and Denoising Objectives",
+      "file_path": "12_Generative_AI_RAG_and_Agents/03_Diffusion_Models_Forward_Reverse_Denoising.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-01"
+      ],
+      "estimated_hours": 3.5,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Computer Vision Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-04",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Multimodal AI and Vision-Language Models",
+      "file_path": "12_Generative_AI_RAG_and_Agents/04_Multimodal_AI_and_Vision_Language_Models.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-06",
+        "M09-06"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "LLM Engineer",
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-05",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Embeddings, Cosine Similarity, and ANN Indexing (FAISS/pgvector/Qdrant)",
+      "file_path": "12_Generative_AI_RAG_and_Agents/05_Embeddings_Cosine_Similarity_and_ANN_FAISS_pgvector_Qdrant.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M10-06",
+        "M01-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-06",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Document Ingestion, Chunking, and Metadata Filtering",
+      "file_path": "12_Generative_AI_RAG_and_Agents/06_Document_Ingestion_Chunking_and_Metadata_Filtering.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M12-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-07",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Sparse (BM25), Dense, Hybrid Search, and Reranking",
+      "file_path": "12_Generative_AI_RAG_and_Agents/07_Sparse_BM25_Dense_Hybrid_Search_and_Reranking.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M12-06"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-08",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Query Rewriting, Context Construction, Citations, and RAG Evaluation",
+      "file_path": "12_Generative_AI_RAG_and_Agents/08_Query_Rewriting_Context_Citations_and_RAG_Evaluation.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M12-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-09",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Prompt Engineering, Structured Outputs, and Function/Tool Calling",
+      "file_path": "12_Generative_AI_RAG_and_Agents/09_Prompt_Engineering_Structured_Outputs_Function_Calling.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M11-13"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-10",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Agent Workflows, Planning, Memory, and State Management",
+      "file_path": "12_Generative_AI_RAG_and_Agents/10_Agent_Workflows_Planning_Memory_and_State.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M12-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-11",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Multi-Agent Systems, Human-in-the-Loop, and MCP Fundamentals",
+      "file_path": "12_Generative_AI_RAG_and_Agents/11_Multi_Agent_HITL_and_MCP_Fundamentals.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-10"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-12",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Agent Observability, Security, Prompt Injection, and Cost Optimization",
+      "file_path": "12_Generative_AI_RAG_and_Agents/12_Agent_Observability_Security_Prompt_Injection_Cost.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-08",
+        "M12-10"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M12-13",
+      "module": "12_Generative_AI_RAG_and_Agents",
+      "title": "Mini-Project: Khmer & English Document Assistant (RAG + Citations + Tools)",
+      "file_path": "12_Generative_AI_RAG_and_Agents/13_Mini_Project_Khmer_English_RAG_Agent_Assistant.ipynb",
+      "kind": "mini_project",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-08",
+        "M12-10"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-01",
+      "module": "13_Reinforcement_Learning",
+      "title": "RL Fundamentals: Agents, Environments, States, Actions, Rewards & MDPs",
+      "file_path": "13_Reinforcement_Learning/01_RL_Fundamentals_Agents_Envs_MDPs.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M02-04"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-02",
+      "module": "13_Reinforcement_Learning",
+      "title": "Policies, Value Functions, and Bellman Equations",
+      "file_path": "13_Reinforcement_Learning/02_Policies_Value_Functions_and_Bellman_Equations.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M13-01"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-03",
+      "module": "13_Reinforcement_Learning",
+      "title": "Dynamic Programming: Policy Iteration and Value Iteration",
+      "file_path": "13_Reinforcement_Learning/03_Dynamic_Programming_Policy_and_Value_Iteration.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M13-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-04",
+      "module": "13_Reinforcement_Learning",
+      "title": "Multi-Armed Bandits: Exploration vs Exploitation",
+      "file_path": "13_Reinforcement_Learning/04_Multi_Armed_Bandits_Exploration_Exploitation.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M13-01",
+        "M02-05"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-05",
+      "module": "13_Reinforcement_Learning",
+      "title": "Monte Carlo Methods for Reinforcement Learning",
+      "file_path": "13_Reinforcement_Learning/05_Monte_Carlo_Methods_for_RL.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M13-03"
+      ],
+      "estimated_hours": 2.5,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-06",
+      "module": "13_Reinforcement_Learning",
+      "title": "Temporal Difference Learning: SARSA and Q-Learning",
+      "file_path": "13_Reinforcement_Learning/06_Temporal_Difference_SARSA_and_QLearning.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M13-03",
+        "M13-04"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-07",
+      "module": "13_Reinforcement_Learning",
+      "title": "Deep Q-Networks (DQN), Experience Replay, and Target Networks",
+      "file_path": "13_Reinforcement_Learning/07_Deep_Q_Networks_Replay_and_Target_Networks.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M13-06",
+        "M08-10"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-08",
+      "module": "13_Reinforcement_Learning",
+      "title": "Policy Gradients and REINFORCE",
+      "file_path": "13_Reinforcement_Learning/08_Policy_Gradients_and_REINFORCE.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M13-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-09",
+      "module": "13_Reinforcement_Learning",
+      "title": "Actor-Critic, PPO Fundamentals, and Reward Design",
+      "file_path": "13_Reinforcement_Learning/09_Actor_Critic_PPO_and_Reward_Design.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M13-08"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M13-10",
+      "module": "13_Reinforcement_Learning",
+      "title": "Mini-Project: Train an RL Agent in a Reproducible Simulated Environment",
+      "file_path": "13_Reinforcement_Learning/10_Mini_Project_Simulated_Environment_RL_Agent.ipynb",
+      "kind": "mini_project",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M13-06",
+        "M13-07"
+      ],
+      "estimated_hours": 4.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-01",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Relational Database Design, PostgreSQL, and Advanced SQL",
+      "file_path": "14_Data_Engineering_and_MLOps/01_Relational_Databases_PostgreSQL_and_Advanced_SQL.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M03-03"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-02",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "ETL, ELT, Batch Processing, and Streaming Concepts",
+      "file_path": "14_Data_Engineering_and_MLOps/02_ETL_ELT_Batch_and_Streaming_Concepts.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-01"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "Data Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-03",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Apache Spark Architecture, PySpark DataFrames, and Spark SQL",
+      "file_path": "14_Data_Engineering_and_MLOps/03_Apache_Spark_PySpark_DataFrames_and_SparkSQL.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-02"
+      ],
+      "estimated_hours": 3.5,
+      "required": true,
+      "career_tracks": [
+        "Data Engineer",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-04",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Distributed Processing: Partitioning, Joins, Shuffles, and Parquet",
+      "file_path": "14_Data_Engineering_and_MLOps/04_Partitioning_Joins_Shuffles_and_Parquet.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M14-03"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-05",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Data Warehouses, Lakes, Lakehouses, Airflow, and Data Quality Testing",
+      "file_path": "14_Data_Engineering_and_MLOps/05_Data_Warehouses_Lakes_Lakehouses_Airflow_Quality.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-02"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-06",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "ML System Design and Experiment Tracking with MLflow",
+      "file_path": "14_Data_Engineering_and_MLOps/06_ML_System_Design_and_Experiment_Tracking_MLflow.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M06-05",
+        "M06-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Scientist",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-07",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Dataset/Model Versioning, Model Registry, and Serialization",
+      "file_path": "14_Data_Engineering_and_MLOps/07_Data_Model_Versioning_Registry_Serialization.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-06"
+      ],
+      "estimated_hours": 2.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-08",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "FastAPI, REST API Design, Batch and Real-Time Model Serving",
+      "file_path": "14_Data_Engineering_and_MLOps/08_FastAPI_REST_APIs_Batch_and_Realtime_Serving.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-07"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "LLM Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-09",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Docker, Docker Compose, CI/CD, and Automated Testing",
+      "file_path": "14_Data_Engineering_and_MLOps/09_Docker_Docker_Compose_CICD_and_Automated_Testing.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-08"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer",
+        "LLM Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-10",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Model Monitoring, Data/Concept Drift, and Retraining Strategies",
+      "file_path": "14_Data_Engineering_and_MLOps/10_Monitoring_Data_Concept_Drift_and_Retraining.ipynb",
+      "kind": "lesson",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "M14-08"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-11",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Feature Stores, Logging, and Observability",
+      "file_path": "14_Data_Engineering_and_MLOps/11_Feature_Stores_Logging_and_Observability.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M14-05",
+        "M14-10"
+      ],
+      "estimated_hours": 2.5,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-12",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "LLMOps, Model Security, Privacy, and Responsible AI",
+      "file_path": "14_Data_Engineering_and_MLOps/12_LLMOps_Model_Security_Privacy_Responsible_AI.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-12",
+        "M14-10"
+      ],
+      "estimated_hours": 3.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-13",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Cloud Deployment, Kubernetes Fundamentals, Performance & Cost Management",
+      "file_path": "14_Data_Engineering_and_MLOps/13_Cloud_Kubernetes_Performance_and_Cost_Management.ipynb",
+      "kind": "lesson",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M14-09"
+      ],
+      "estimated_hours": 3.0,
+      "required": false,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M14-14",
+      "module": "14_Data_Engineering_and_MLOps",
+      "title": "Mini-Project: Deploy and Monitor an End-to-End ML System",
+      "file_path": "14_Data_Engineering_and_MLOps/14_Mini_Project_Deploy_and_Monitor_ML_System.ipynb",
+      "kind": "mini_project",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M14-08",
+        "M14-09",
+        "M14-10"
+      ],
+      "estimated_hours": 4.5,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-01",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 01A: Financial Forecasting Data, Baselines & Modeling",
+      "file_path": "15_Capstone_Projects/Capstone_01_Financial_Forecasting_Platform/01_Data_Modeling_and_Experiments.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M07-13"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "Financial Data Scientist",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-02",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 01B: Risk Scenarios, Dashboard & FastAPI Service",
+      "file_path": "15_Capstone_Projects/Capstone_01_Financial_Forecasting_Platform/02_Evaluation_Deployment_and_Analysis.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M15-01",
+        "M14-08"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "Financial Data Scientist",
+        "Data Scientist"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-03",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 02A: Credit Risk & Fraud Feature Engineering and Models",
+      "file_path": "15_Capstone_Projects/Capstone_02_Banking_Credit_Risk_and_Fraud/01_Data_Modeling_and_Experiments.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M04-18",
+        "M06-11"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "Financial Data Scientist",
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-04",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 02B: Calibration, SHAP, Fairness & Business Cost Analysis",
+      "file_path": "15_Capstone_Projects/Capstone_02_Banking_Credit_Risk_and_Fraud/02_Evaluation_Deployment_and_Analysis.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M15-03"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "Financial Data Scientist",
+        "Data Scientist",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-05",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 03A: Khmer Document Preprocessing, Detection & OCR",
+      "file_path": "15_Capstone_Projects/Capstone_03_Khmer_Document_Intelligence/01_Data_Modeling_and_Experiments.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M09-13"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-06",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 03B: Layout Extraction, CER/WER Evaluation & Structured JSON",
+      "file_path": "15_Capstone_Projects/Capstone_03_Khmer_Document_Intelligence/02_Evaluation_Deployment_and_Analysis.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M15-05"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "Computer Vision Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-07",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 04A: Mini-GPT Tokenizer, Architecture & Training Loop",
+      "file_path": "15_Capstone_Projects/Capstone_04_GPT_Language_Model_From_Scratch/01_Data_Modeling_and_Experiments.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M11-15"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-08",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 04B: Mini-GPT Checkpointing, Perplexity Eval & Generation",
+      "file_path": "15_Capstone_Projects/Capstone_04_GPT_Language_Model_From_Scratch/02_Evaluation_Deployment_and_Analysis.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M15-07"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-09",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 05A: Hybrid RAG Pipeline, Reranking & Citations",
+      "file_path": "15_Capstone_Projects/Capstone_05_Production_RAG_and_AI_Agent/01_Data_Modeling_and_Experiments.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M12-13"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-10",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 05B: Tool-Calling Agent, Security Guardrails, Eval & FastAPI",
+      "file_path": "15_Capstone_Projects/Capstone_05_Production_RAG_and_AI_Agent/02_Evaluation_Deployment_and_Analysis.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M15-09",
+        "M14-08"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "LLM Engineer",
+        "AI/ML Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-11",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 06A: End-to-End Pipeline, Data Validation & Model Registry",
+      "file_path": "15_Capstone_Projects/Capstone_06_End_to_End_Production_AI_Platform/01_Data_Modeling_and_Experiments.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M14-14"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    },
+    {
+      "notebook_id": "M15-12",
+      "module": "15_Capstone_Projects",
+      "title": "Capstone 06B: Serving, Drift Monitoring, CI/CD & Dashboard",
+      "file_path": "15_Capstone_Projects/Capstone_06_End_to_End_Production_AI_Platform/02_Evaluation_Deployment_and_Analysis.ipynb",
+      "kind": "capstone",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "M15-11"
+      ],
+      "estimated_hours": 6.0,
+      "required": true,
+      "career_tracks": [
+        "AI/ML Engineer",
+        "Data Engineer"
+      ],
+      "implementation_status": "pending",
+      "execution_status": "not_run"
+    }
+  ]
+}
