@@ -1,11 +1,19 @@
-# Next Actions
+# Next Actions & Maintenance Guide
 
-1. **Batch 1 — Foundations**:
-   - Implement `00_Python_and_Environment/` (README, 10 notebooks, `ASSESSMENT.md`, `solutions/00_Python_and_Environment/`).
-   - Implement `01_Mathematics_for_AI/` (README, 15 notebooks, `ASSESSMENT.md`, `solutions/01_Mathematics_for_AI/`).
-   - Implement `02_Probability_and_Statistics/` (README, 13 notebooks, `ASSESSMENT.md`, `solutions/02_Probability_and_Statistics/`).
-   - Execute and validate all 38 Batch 1 notebooks with `python scripts/validate_notebooks.py --module <mod> --execute`.
-2. **Batch 2 — Data Science & Preprocessing**:
-   - Implement `03_Data_Science_and_Preprocessing/` (12 notebooks + README + ASSESSMENT + solutions).
-3. **Batches 3–14**:
-   - Continue sequentially through Modules 04–15 and final audit.
+All planned curriculum milestones (`00_Python_and_Environment` through `15_Capstone_Projects`, `204 / 204` notebooks) are complete and validated. Recommended optional next steps for the student:
+
+1. **Optional GPU / Extended `.venv` Setup**:
+   ```bash
+   python -m venv .venv
+   # Activate .venv, then install core + CUDA PyTorch + optional libraries:
+   pip install -r requirements.txt -r requirements-advanced.txt
+   ```
+2. **Study Workflow**:
+   - Open `ROADMAP.md` and `CURRICULUM.md` to pick your track (Data Scientist, ML Engineer, LLM/RAG Engineer, MLOps, Financial Data Scientist).
+   - Work sequentially through module notebooks in VS Code (`Shift+Enter`), complete Section 11 exercises independently before checking `solutions/<module>/EXERCISE_SOLUTIONS.md`, and complete each module's `ASSESSMENT.md`.
+3. **Continuous Verification**:
+   ```bash
+   pytest
+   ruff check src tests scripts
+   python scripts/validate_notebooks.py --quick
+   ```

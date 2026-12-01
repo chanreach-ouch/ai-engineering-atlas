@@ -1,0 +1,7 @@
+# Module 09 Assessment — Computer Vision and Khmer OCR
+
+1. **Convolution Output Shape & Parameter Count (20 pts)**: An input feature map of shape `(B, 32, 64, 64)` passes through `Conv2d(in_channels=32, out_channels=64, kernel_size=3, stride=2, padding=1, bias=False)`. What is the exact output shape and parameter count? How many parameters does a Depthwise Separable equivalent (`3x3` depthwise + `1x1` pointwise) use?
+2. **IoU & Non-Maximum Suppression (20 pts)**: Given two bounding boxes `[0, 0, 10, 10]` and `[5, 5, 15, 15]`, calculate their exact Intersection over Union (IoU). Why does NMS sort predictions by confidence descending before suppressing overlaps?
+3. **CTC Loss & Blank Tokens (20 pts)**: In CRNN OCR decoding, how does CTC collapse `["k", "k", "-", "k", "h", "h"]` vs `["k", "k", "h", "h"]` (where `-` is the blank token)? Why is CTC alignment-free?
+4. **CER vs WER for Khmer OCR (20 pts)**: Why is **Character Error Rate (CER)** especially important alongside Word Error Rate (WER) for Khmer script (which is written without spaces between words, uses stacked subscript consonants *coeng*, and combines vowels above/below/left/right of base consonants)?
+5. **Document Deskew & Perspective Correction (20 pts)**: Explain the difference between affine rotation (deskewing) and 4-point projective homography (`cv2.getPerspectiveTransform`), and why adaptive thresholding beats global Otsu thresholding under uneven phone-camera shadows.

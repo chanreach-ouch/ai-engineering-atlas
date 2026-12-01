@@ -1,4 +1,4 @@
-"""Calculate curriculum progress and synchronize PROGRESS.md and reports/CURRICULUM_COVERAGE.json."""
+"""Compute curriculum progress from configs/curriculum_manifest.json and update PROGRESS.md."""
 
 from __future__ import annotations
 
@@ -13,83 +13,95 @@ PROGRESS_PATH = ROOT / "PROGRESS.md"
 COVERAGE_PATH = ROOT / "reports" / "CURRICULUM_COVERAGE.json"
 
 
-def update_progress_artifacts() -> Dict[str, Any]:
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    notebooks: List[Dict[str, Any]] = manifest["notebooks"]
+def compute_progress(sync_disk: bool = True) -> Dict[str, Any]:
+    data = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    notebooks: List[Dict[str, Any]] = data["notebooks"]
 
-    by_module: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    by_module: Dict[str, Dict[str, Any]] = defaultdict(
+        lambda: {"total": 0, "completed": 0, "passed": 0, "smoke_passed": 0, "failed": 0, "hours": 0.0}
+    )
+
     for nb in notebooks:
-        nb_file = ROOT / nb["file_path"]
-        if not nb_file.exists():
+        nb_path = ROOT / nb["file_path"]
+        if sync_disk and not nb_path.exists():
             nb["implementation_status"] = "pending"
-        by_module[nb["module"]].append(nb)
+            nb["execution_status"] = "not_run"
+
+        mod = by_module[nb["module"]]
+        mod["total"] += 1
+        mod["hours"] += float(nb["estimated_hours"])
+        if nb["implementation_status"] == "completed":
+            mod["completed"] += 1
+        if nb["execution_status"] == "passed":
+            mod["passed"] += 1
+        elif nb["execution_status"] == "smoke_passed":
+            mod["smoke_passed"] += 1
+        elif nb["execution_status"] == "failed":
+            mod["failed"] += 1
+
+    if sync_disk:
+        MANIFEST_PATH.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
     total = len(notebooks)
-    implemented = sum(1 for n in notebooks if n["implementation_status"] == "completed")
-    executed_passed = sum(
-        1 for n in notebooks if n["execution_status"] in {"passed", "smoke_passed"}
-    )
-    required_total = sum(1 for n in notebooks if n["required"])
-    required_impl = sum(
-        1 for n in notebooks if n["required"] and n["implementation_status"] == "completed"
-    )
+    completed = sum(m["completed"] for m in by_module.values())
+    passed = sum(m["passed"] for m in by_module.values())
+    smoke_passed = sum(m["smoke_passed"] for m in by_module.values())
+    failed = sum(m["failed"] for m in by_module.values())
 
-    module_summary = {}
-    lines = [
-        "# Course Progress Tracker — AI Engineering: Zero to Advanced",
-        "",
-        f"- **Implemented Notebooks**: {implemented} / {total} ({100.0 * implemented / total:.1f}%)",
-        f"- **Execution Validated**: {executed_passed} / {total} ({100.0 * executed_passed / total:.1f}%)",
-        f"- **Required Lessons Implemented**: {required_impl} / {required_total}",
-        "",
-        "> Run `python scripts/check_progress.py` to refresh this file from `configs/curriculum_manifest.json`.",
-        "",
-    ]
-
-    for mod_name, mod_nbs in by_module.items():
-        mod_impl = sum(1 for n in mod_nbs if n["implementation_status"] == "completed")
-        mod_exec = sum(1 for n in mod_nbs if n["execution_status"] in {"passed", "smoke_passed"})
-        module_summary[mod_name] = {
-            "total": len(mod_nbs),
-            "implemented": mod_impl,
-            "validated": mod_exec,
-        }
-        lines.append(f"## {mod_name} ({mod_impl}/{len(mod_nbs)} implemented, {mod_exec}/{len(mod_nbs)} validated)")
-        lines.append("")
-        for n in mod_nbs:
-            box = "x" if n["implementation_status"] == "completed" else " "
-            req_tag = "Required" if n["required"] else "Optional"
-            exec_tag = n["execution_status"]
-            lines.append(
-                f"- [{box}] `{n['notebook_id']}` [{n['title']}]({n['file_path']}) "
-                f"— *{n['difficulty']}*, {n['estimated_hours']}h, {req_tag}, exec: `{exec_tag}`"
-            )
-        lines.append("")
-
-    PROGRESS_PATH.write_text("\n".join(lines), encoding="utf-8")
-
-    coverage = {
+    summary = {
         "total_notebooks": total,
-        "implemented_notebooks": implemented,
-        "implementation_pct": round(100.0 * implemented / total, 2) if total else 0.0,
-        "validated_notebooks": executed_passed,
-        "execution_validation_pct": round(100.0 * executed_passed / total, 2) if total else 0.0,
-        "required_total": required_total,
-        "required_implemented": required_impl,
-        "modules": module_summary,
+        "completed_notebooks": completed,
+        "implementation_pct": round(100.0 * completed / total, 2) if total else 0.0,
+        "validated_passed": passed,
+        "validated_smoke_passed": smoke_passed,
+        "validated_failed": failed,
+        "execution_pct": round(100.0 * (passed + smoke_passed) / total, 2) if total else 0.0,
+        "modules": dict(by_module),
     }
+
     COVERAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    COVERAGE_PATH.write_text(json.dumps(coverage, indent=2), encoding="utf-8")
-    MANIFEST_PATH.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    return coverage
+    COVERAGE_PATH.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    _write_progress_md(notebooks, summary)
+    return summary
+
+
+def _write_progress_md(notebooks: List[Dict[str, Any]], summary: Dict[str, Any]) -> None:
+    lines = [
+        "# Progress Tracker — AI Engineering: Zero to Advanced",
+        "",
+        f"- **Implemented Lessons**: {summary['completed_notebooks']} / {summary['total_notebooks']} ({summary['implementation_pct']}%)",
+        f"- **Execution Validated**: {summary['validated_passed']} passed + {summary['validated_smoke_passed']} smoke-tested ({summary['execution_pct']}%)",
+        "",
+        "## Module Summary",
+        "",
+        "| Module | Implemented | Executed | Est. Hours |",
+        "| :--- | :---: | :---: | :---: |",
+    ]
+    for mod, stats in summary["modules"].items():
+        exec_ok = stats["passed"] + stats["smoke_passed"]
+        lines.append(f"| `{mod}` | {stats['completed']}/{stats['total']} | {exec_ok}/{stats['total']} | {stats['hours']:.1f}h |")
+
+    current_mod = None
+    for nb in notebooks:
+        if nb["module"] != current_mod:
+            current_mod = nb["module"]
+            lines.extend(["", f"### `{current_mod}`", ""])
+        mark = "x" if nb["implementation_status"] == "completed" else " "
+        req_tag = "Required" if nb["required"] else "Optional"
+        lines.append(
+            f"- [{mark}] **{nb['notebook_id']}**: [{nb['title']}]({nb['file_path']}) "
+            f"(`{nb['difficulty']}`, `{req_tag}`, `{nb['estimated_hours']}h`, exec: `{nb['execution_status']}`)"
+        )
+
+    PROGRESS_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def main() -> None:
-    cov = update_progress_artifacts()
+    summary = compute_progress(sync_disk=True)
     print(
-        f"Progress: {cov['implemented_notebooks']}/{cov['total_notebooks']} implemented "
-        f"({cov['implementation_pct']}%), {cov['validated_notebooks']} validated "
-        f"({cov['execution_validation_pct']}%)."
+        f"Progress: {summary['completed_notebooks']}/{summary['total_notebooks']} implemented "
+        f"({summary['implementation_pct']}%), "
+        f"{summary['validated_passed']} passed + {summary['validated_smoke_passed']} smoke-tested."
     )
 
 

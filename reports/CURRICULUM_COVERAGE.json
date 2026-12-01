@@ -1,91 +1,139 @@
 {
   "total_notebooks": 204,
-  "implemented_notebooks": 0,
-  "implementation_pct": 0.0,
-  "validated_notebooks": 0,
-  "execution_validation_pct": 0.0,
-  "required_total": 186,
-  "required_implemented": 0,
+  "completed_notebooks": 204,
+  "implementation_pct": 100.0,
+  "validated_passed": 204,
+  "validated_smoke_passed": 0,
+  "validated_failed": 0,
+  "execution_pct": 100.0,
   "modules": {
     "00_Python_and_Environment": {
       "total": 10,
-      "implemented": 0,
-      "validated": 0
+      "completed": 10,
+      "passed": 10,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 24.5
     },
     "01_Mathematics_for_AI": {
       "total": 15,
-      "implemented": 0,
-      "validated": 0
+      "completed": 15,
+      "passed": 15,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 41.0
     },
     "02_Probability_and_Statistics": {
       "total": 13,
-      "implemented": 0,
-      "validated": 0
+      "completed": 13,
+      "passed": 13,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 35.5
     },
     "03_Data_Science_and_Preprocessing": {
       "total": 12,
-      "implemented": 0,
-      "validated": 0
+      "completed": 12,
+      "passed": 12,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 31.0
     },
     "04_Supervised_Machine_Learning": {
       "total": 18,
-      "implemented": 0,
-      "validated": 0
+      "completed": 18,
+      "passed": 18,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 52.5
     },
     "05_Unsupervised_Machine_Learning": {
       "total": 11,
-      "implemented": 0,
-      "validated": 0
+      "completed": 11,
+      "passed": 11,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 30.0
     },
     "06_Applied_Machine_Learning": {
       "total": 11,
-      "implemented": 0,
-      "validated": 0
+      "completed": 11,
+      "passed": 11,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 30.5
     },
     "07_Time_Series_and_Financial_Forecasting": {
       "total": 13,
-      "implemented": 0,
-      "validated": 0
+      "completed": 13,
+      "passed": 13,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 40.5
     },
     "08_Deep_Learning_and_PyTorch": {
       "total": 13,
-      "implemented": 0,
-      "validated": 0
+      "completed": 13,
+      "passed": 13,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 37.5
     },
     "09_Computer_Vision": {
       "total": 13,
-      "implemented": 0,
-      "validated": 0
+      "completed": 13,
+      "passed": 13,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 40.5
     },
     "10_Natural_Language_Processing": {
       "total": 11,
-      "implemented": 0,
-      "validated": 0
+      "completed": 11,
+      "passed": 11,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 31.5
     },
     "11_Transformers_and_LLMs": {
       "total": 15,
-      "implemented": 0,
-      "validated": 0
+      "completed": 15,
+      "passed": 15,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 49.0
     },
     "12_Generative_AI_RAG_and_Agents": {
       "total": 13,
-      "implemented": 0,
-      "validated": 0
+      "completed": 13,
+      "passed": 13,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 40.0
     },
     "13_Reinforcement_Learning": {
       "total": 10,
-      "implemented": 0,
-      "validated": 0
+      "completed": 10,
+      "passed": 10,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 30.5
     },
     "14_Data_Engineering_and_MLOps": {
       "total": 14,
-      "implemented": 0,
-      "validated": 0
+      "completed": 14,
+      "passed": 14,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 42.5
     },
     "15_Capstone_Projects": {
       "total": 12,
-      "implemented": 0,
-      "validated": 0
+      "completed": 12,
+      "passed": 12,
+      "smoke_passed": 0,
+      "failed": 0,
+      "hours": 72.0
     }
   }
 }

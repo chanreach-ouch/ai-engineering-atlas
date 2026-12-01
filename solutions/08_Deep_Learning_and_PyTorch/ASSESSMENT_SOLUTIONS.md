@@ -1,0 +1,7 @@
+# Module 08 Assessment Solutions
+
+1. **Linear Backprop**: $\\frac{\\partial L}{\\partial W} = X^\\top G \\in \\mathbb{R}^{d_{\\text{in}} \\times d_{\\text{out}}}$, $\\frac{\\partial L}{\\partial b} = \\sum_{i=1}^B G_{i,:} \\in \\mathbb{R}^{d_{\\text{out}}}$, $\\frac{\\partial L}{\\partial X} = G W^\\top \\in \\mathbb{R}^{B \\times d_{\\text{in}}}$.
+2. **Xavier vs He**: ReLU zeroes out negative half-space activations, halving output variance $\\mathbb{E}[\\text{ReLU}(z)^2] = \\frac{1}{2}\\text{Var}(z)$ for symmetric zero-mean $z$. Multiplying variance by 2 ($\\text{Var}(W) = 2 / d_{\\text{in}}$) keeps signal and gradient variance constant across depth.
+3. **BatchNorm vs LayerNorm**: BatchNorm normalizes across the batch dimension $(B, H, W)$ per channel using running stats in `eval()` (breaks at tiny batch size or variable sequence lengths); LayerNorm normalizes across the feature dimension $(d)$ independently per token/sample, behaving identically in train and eval.
+4. **Three PyTorch Bugs**: (a) Omitting `zero_grad()` accumulates gradients across steps; (b) omitting `model.eval()` + `no_grad()` leaves Dropout/BatchNorm training mode active and wastes memory storing autograd graphs; (c) `BCEWithLogitsLoss` already applies sigmoid internally—passing `sigmoid(logits)` double-squashes outputs.
+5. **Inverted Dropout**: Scaling surviving activations by $\\frac{1}{1 - p}$ during training keeps expected activation $\\mathbb{E}[\\tilde{h}] = (1-p)\\frac{h}{1-p} + p \\cdot 0 = h$ identical to inference without touching test-time weights.

@@ -1,0 +1,7 @@
+# Module 11 Assessment — Transformers and Large Language Models
+
+1. **Scaling by $1 / \\sqrt{d_k}$ (20 pts)**: Let $q, k \\in \\mathbb{R}^{d_k}$ have independent entries with mean $0$ and variance $1$. Derive $\\text{Var}(q^\\top k)$ and explain why omitting $1 / \\sqrt{d_k}$ harms Softmax gradients for large $d_k$.
+2. **Causal Masking & Autoregressive Training (20 pts)**: Write out the $(4 \\times 4)$ additive attention mask $M$ added to $QK^\\top / \\sqrt{d_k}$ for causal self-attention, and explain why parallel next-token cross-entropy training still preserves strict left-to-right causality.
+3. **RoPE Relative Position Property (20 pts)**: Why does applying orthogonal rotation $R(\\theta_m)$ to $q_m$ and $R(\\theta_n)$ to $k_n$ produce an inner product $(R_m q)^\\top (R_n k) = q^\\top R_{n - m} k$ that depends solely on relative offset $(n - m)$?
+4. **LoRA Parameter Efficiency (20 pts)**: For a Linear projection $W_0 \\in \\mathbb{R}^{4096 \\times 4096}$, how many trainable weights does a rank-$r=8$ LoRA adapter $B A$ add, and how are $A$ and $B$ initialized so the model matches the pretrained weights identically at step $0$?
+5. **KV Cache Memory & Complexity (20 pts)**: Compare per-step decoding complexity with vs without KV caching across sequence length $L$, and derive the KV cache memory formula in bytes for batch $B$, layers $N_L$, KV heads $H_{kv}$, head dim $d_h$, seq len $L$, and fp16 (`2` bytes).

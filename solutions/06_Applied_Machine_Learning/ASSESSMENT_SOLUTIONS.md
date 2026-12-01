@@ -1,0 +1,9 @@
+# Module 06 Assessment Solutions
+
+1. **Learning Curves**:
+   - *High bias*: Both training and validation error plateau at a high error floor close together; adding more data barely helps—add richer features or model capacity.
+   - *High variance*: Training error stays very low while validation error is much higher with a wide gap; collecting more training data narrows the gap and helps substantially.
+2. **Nested CV**: Selecting hyperparameters using the same outer CV score optimizes over random fold noise (*winner's curse*). Nested CV uses an inner CV loop per outer training fold to pick hyperparameters and evaluates the chosen configuration once on the untouched outer test fold.
+3. **Calibration vs ROC-AUC**: ROC-AUC depends only on **rank ordering** of scores. Multiplying/squashing probabilities monotonically (e.g., mapping `[0.01, 0.99]` to `[0.45, 0.55]` or overconfident boosting margins) preserves `ROC-AUC = 0.92` while ruining Brier score and expected cost thresholds. Platt scaling fits a 1D logistic sigmoid on out-of-fold logits (low variance, parametric); Isotonic regression fits a non-parametric monotonic step function (needs ~1,000+ calibration samples to avoid overfitting).
+4. **Correlated Features**: Permutation importance shuffles one feature while leaving its twin intact, so the model falls back on the correlated twin and **splits or depresses** importance across both! TreeSHAP distributes credit across coalition subsets (though conditional vs interventional SHAP assumptions still matter).
+5. **Fairness**: Demographic Parity requires equal positive prediction rates $P(\\hat{Y}=1 | A=a)$; Equalized Odds requires equal TPR and FPR across groups. When true base rates $P(Y=1 | A=a)$ differ across groups, it is mathematically impossible (outside perfect 100% accuracy) to simultaneously satisfy calibration, Equalized Odds, and Demographic Parity.

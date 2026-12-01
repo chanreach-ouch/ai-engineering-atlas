@@ -1,0 +1,7 @@
+# Module 05 Assessment Solutions
+
+1. **K-Means vs GMM**: K-Means uses hard Euclidean Voronoi assignments, implicitly assuming spherical isotropic clusters of roughly equal radius. GMM fits full per-cluster covariance matrices $\\Sigma_k$ and soft posterior responsibilities $\\gamma_{ik}$, modeling elliptical orientations and overlapping densities.
+2. **PCA via SVD**: Given centered $X_c = U \\Sigma V^\\top$, $\\frac{1}{n-1} X_c^\\top X_c = V \\frac{\\Sigma^2}{n-1} V^\\top$. Thus right singular vectors $V$ are principal directions and eigenvalues are $\\sigma_i^2 / (n-1)$. SVD avoids forming $X_c^\\top X_c$, which squares the condition number $\\kappa(X_c)$ and loses precision.
+3. **DBSCAN vs HDBSCAN**: Core points have $\\ge \\text{min\\_samples}$ neighbors within `eps`; border points lie within `eps` of a core point; all others are noise. Fixed global `eps` either merges dense clusters or shatters sparse ones; HDBSCAN builds a mutual-reachability hierarchy across densities.
+4. **t-SNE Traps**: Perplexity-adaptive local neighborhoods equalize visual cluster widths (so area does not represent variance) and do not preserve global inter-cluster distances. Standard t-SNE is non-parametric (no learned $f(x)$ mapping for new points).
+5. **Anomaly Validation**: Inject known synthetic/held-out historical anomalies into a clean validation split, measure Precision@K / PR-AUC, inspect score stability across bootstrap seeds, and perform manual domain audits on top-ranked alerts.
